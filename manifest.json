@@ -1,0 +1,21 @@
+{
+  "name": "Chatty AI",
+  "short_name": "Chatty",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#112117",
+  "theme_color": "#112117",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuABXwnUuIgwjGW7JdbuWk7oMLVyRIXlBYeKvyQJHEBxEUAkT-OuYodeKhaRF7n5vff2ayGCng4FvVzKtXNKQNQqA2g1L9uqg6ekKukZ8U9ee2TYtOA6oFtgJB3DSaXmIM-Tr_Tkv9RUwUF9TAnoebJNCwSQUfSwgzPyhiN8lYbNIFzuiV5TlPNNxilZz7a3hJ0sOd5ee5RM9MmRbOaspygjRvD9t5dFHUTjm8ZKRKylmvDFYXmoIwD7UZvDW0tmg7JNeO1oOGaHRGwC",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuABXwnUuIgwjGW7JdbuWk7oMLVyRIXlBYeKvyQJHEBxEUAkT-OuYodeKhaRF7n5vff2ayGCng4FvVzKtXNKQNQqA2g1L9uqg6ekKukZ8U9ee2TYtOA6oFtgJB3DSaXmIM-Tr_Tkv9RUwUF9TAnoebJNCwSQUfSwgzPyhiN8lYbNIFzuiV5TlPNNxilZz7a3hJ0sOd5ee5RM9MmRbOaspygjRvD9t5dFHUTjm8ZKRKylmvDFYXmoIwD7UZvDW0tmg7JNeO1oOGaHRGwC",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
